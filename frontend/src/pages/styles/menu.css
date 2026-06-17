@@ -1,0 +1,93 @@
+.menu-page {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.menu-section {
+    background-color: rgb(180, 211, 237);
+  flex: 4;
+  width: 85%;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.menu-card {
+  background: white;
+  width: 320px;
+  border-radius: 10px;
+  padding: 20px;
+}
+.h2{color: rgb(191, 5, 5);
+font-style: italic;
+z-index: 1000;
+text-align: center;
+padding: 10px;
+letter-spacing: 2px;
+font-size: 32px;}
+
+.menu-card h2 {
+  text-align: center;
+  color: rgb(110, 41, 51);
+  margin-bottom: 20px;
+}
+
+.menu-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.menu-card th {
+  padding: 10px;
+}
+
+.menu-card td {
+  padding: 10px;
+  text-align: center;
+}
+
+.summary {
+  flex: 1;
+  background: rgb(237, 197, 197);
+  padding: 20px;
+  border-radius: 10px;
+  height: fit-content;
+  width: 15%;
+}
+
+.summary h2 {
+  margin-bottom: 20px;
+}
+
+.summary button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: green;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.summary button:hover {
+  opacity: 0.9;
+}
+
+.disabled-row {
+  opacity: 0.5;
+  background-color: #f2f2f2;
+}
+
+button {
+  margin: 2px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+@media(max-width:760px){
+  .menu-page, .menu-section {flex-direction: column; }
+ /* .menu-card, .summary{font-size: 14px;}
+ .menu-page, .summary{padding: 100%;}
+} */
+}

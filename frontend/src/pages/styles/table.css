@@ -1,0 +1,119 @@
+.table-container {
+  padding: 20px;
+}
+
+.table-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.table-form input,
+.table-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.table-form button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  background: green;
+  color: white;
+  cursor: pointer;
+}
+
+.table-form button:hover {
+  opacity: 0.9;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #f4f4f4;
+}
+
+.action-cell {
+  white-space: nowrap;
+}
+
+.edit-btn {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background-color: #0b7dda;
+}
+
+.delete-btn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}
+
+.error {
+  color: red;
+  margin: 10px 0;
+}
+
+.search-box {
+  position: relative;
+  width: 300px;
+  margin-bottom: 15px;
+  margin-left: 45%;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px 35px 10px 10px; /* space for X button */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.clear-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #c41919;
+  background-color: #888;
+  padding: 0;
+  line-height: 2;
+  width: 20px;
+}
+
+.clear-btn:hover {
+  color: rgb(22, 15, 15);
+}

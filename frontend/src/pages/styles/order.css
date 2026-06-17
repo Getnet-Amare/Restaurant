@@ -1,0 +1,133 @@
+.order-container {
+  padding: 25px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.order-container h2,
+.order-container h3 {
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-group select {
+  width: 250px;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* Main Table */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: white;
+}
+
+table th {
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+table td {
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  text-align: center;
+  vertical-align: top;
+}
+
+table tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+table tr:hover {
+  background: #eef2ff;
+}
+
+/* Nested Table */
+
+.nested-table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  background: white;
+}
+
+.nested-table th {
+  background: #f3f4f6;
+  color: #111827;
+  font-size: 13px;
+  padding: 6px;
+}
+
+.nested-table td {
+  border: 1px solid #d1d5db;
+  padding: 6px;
+  font-size: 13px;
+}
+
+/* Buttons */
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 3px;
+  font-weight: 500;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:first-child {
+  background: #22c55e;
+  color: white;
+}
+
+button:last-child {
+  background: #ef4444;
+  color: white;
+}
+
+/* Save Order Button */
+
+.order-container > button {
+  background: #2563eb;
+  color: white;
+  margin-top: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .order-container {
+    padding: 10px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .nested-table {
+    min-width: 300px;
+  }
+}

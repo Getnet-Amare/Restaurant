@@ -1,0 +1,103 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+
+  padding: 12px 20px;
+background-color: none;  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* links */
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+
+  padding: 10px 16px;
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+
+  transition: all 0.3s ease;
+}
+
+/* hover effect */
+.navbar a:hover {
+  background: white;
+  color: #34ff2d;
+  transform: translateY(-2px);
+}
+
+/* active click */
+.navbar a:active {
+  transform: scale(0.95);
+}
+
+/* mobile responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navbar a {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+.container{box-sizing: border-box;
+padding: 0;
+margin: 0;
+display: flex;
+justify-content: center;
+align-items: center;}
+
+.drop{position: relative;
+display: inline-block;
+padding: 0px;
+margin: 0;
+ 
+}
+.drop .arrow {
+  width: 12px;
+  height: 10px;
+  transition: transform 0.3s ease;
+}
+
+.drop:hover .arrow {
+  transform: rotate(180deg);
+}
+.drop span{padding: 4px 20px;
+  color: azure;
+margin: 0;}
+span:hover{background-color: darkgrey;}
+span img{height: px;
+width: 15px;}
+
+.content{display: none;
+position:absolute;
+background-color: rgb(245, 252, 249);
+color:rgb(25, 18, 18);
+border-radius: 10px;
+margin-top: 2px;
+min-width:100px;
+padding: 0 10px;
+}
+.drop:hover .content, a{display: block;
+    z-index: 100;
+}
+.content a{text-decoration: none;
+padding: 5px;
+color: rgb(18, 7, 7);}
+.content a:hover{background-color: rgb(52, 38, 38);
+color: rgb(253, 250, 247);
+padding: 5px 10px;}

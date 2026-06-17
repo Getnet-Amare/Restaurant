@@ -1,0 +1,11 @@
+.logo {
+  transition: ease 1.5s;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.logo:hover {
+  transform: scale(0.9) rotate(5deg);
+}

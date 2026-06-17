@@ -1,0 +1,146 @@
+/* ================= MAIN CONTAINER ================= */
+.payment-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* ================= TITLE ================= */
+.payment-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ================= FORM ================= */
+.payment-container form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* full width fields */
+.payment-container form > div:nth-child(1),
+.payment-container form > div:nth-child(2),
+.payment-container form > div:nth-child(3),
+.payment-container form > div:nth-child(4),
+.payment-container form > div:nth-child(5),
+.payment-container form > div:nth-child(6),
+.payment-container form > div:nth-child(7),
+.payment-container form > div:nth-child(8) {
+  grid-column: span 1;
+}
+
+/* label */
+.payment-container label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* inputs */
+.payment-container input,
+.payment-container select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* focus */
+.payment-container input:focus,
+.payment-container select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* readonly */
+.payment-container input[readonly] {
+  background: #f5f5f5;
+  cursor: not-allowed;
+}
+
+/* button */
+.payment-container button {
+  grid-column: span 2;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #28a745;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.payment-container button:hover {
+  background: #218838;
+}
+
+/* ================= PAYMENT TABLE SECTION ================= */
+.payment-table-section {
+  margin-top: 40px;
+}
+
+.payment-table-section h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* TABLE */
+.payment-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  overflow-x: auto;
+  margin: 5px;
+  margin-left: 20px;
+}
+
+.payment-table th,
+.payment-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.payment-table th {
+  background: #f4f4f4;
+  color: #333;
+}
+
+/* DELETE BUTTON */
+.payment-table button {
+  padding: 6px 10px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.payment-table button:hover {
+  background: #a71d2a;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .payment-container form {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-container button {
+    grid-column: span 1;
+  }
+
+  .payment-table {
+    font-size: 14px;
+  }
+}
+.payment-container { max-width: 500px; margin: 30px auto; padding: 25px; background: #ffffff; border-radius: 10px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); } .payment-container h2 { text-align: center; margin-bottom: 20px; color: #333; } .payment-container form { display: flex; flex-direction: column; gap: 15px; } .payment-container label { display: block; margin-bottom: 5px; font-weight: 600; color: #444; } .payment-container input, .payment-container select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; box-sizing: border-box; } .payment-container input:focus, .payment-container select:focus { outline: none; border-color: #007bff; } .payment-container h4 { margin: 10px 0 5px; color: #007bff; } .payment-container p { margin: 0 0 10px; font-size: 14px; color: #666; } .payment-container button { padding: 12px; border: none; border-radius: 6px; background: #28a745; color: white; font-size: 16px; cursor: pointer; transition: 0.3s; } .payment-container button:hover { background: #218838; } .payment-container input[readonly] { background: #f5f5f5; cursor: not-allowed; } @media (max-width: 600px) { .payment-container { margin: 15px; padding: 20px; } }
